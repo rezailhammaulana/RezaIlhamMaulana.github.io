@@ -28,7 +28,7 @@
     .btn.primary{background:var(--accent);color:#10150d;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
     .hero-card{border:1px solid #2a3543;background:linear-gradient(145deg,rgba(167,243,107,.10),rgba(121,217,197,.03) 48%,rgba(255,255,255,.025));border-radius:24px;padding:28px;position:relative;overflow:hidden}
     .hero-card:before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(167,243,107,.18);border-radius:50%;right:-95px;top:-95px;box-shadow:0 0 0 28px rgba(167,243,107,.025),0 0 0 58px rgba(167,243,107,.02)}
-    .avatar{width:112px;height:112px;border-radius:28px;background:linear-gradient(135deg,#a7f36b,#79d9c5);display:grid;place-items:center;color:#10150d;font-size:38px;font-weight:800;letter-spacing:-.08em;margin-bottom:24px}
+    .avatar{width:112px;height:112px;border-radius:28px;object-fit:cover;object-position:center 30%;display:block;margin-bottom:24px;border:2px solid #a7f36b;}
     .hero-card h2{font-size:22px;letter-spacing:-.04em;margin:0}.hero-card p{color:var(--muted);font-size:13px;margin:5px 0 20px}
     .status{display:inline-flex;align-items:center;gap:8px;color:#c5d0dc;font-size:11px;border:1px solid var(--line);padding:7px 10px;border-radius:100px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
     .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.mini{padding:13px;background:rgba(8,12,18,.45);border:1px solid rgba(255,255,255,.07);border-radius:12px}.mini b{display:block;font-size:14px}.mini small{font-size:10px;color:var(--muted)}
@@ -67,7 +67,10 @@
         <div class="actions"><a class="btn primary" href="#projects">Lihat portofolio ↗</a><a class="btn" href="#contact">Hubungi saya</a></div>
       </div>
       <aside class="hero-card">
-        <div class="avatar">RM</div>
+        <img
+          class="avatar"
+          src="profile-reza.jpg"
+          alt="Foto Reza Ilham Maulana"
         <h2>Reza Ilham Maulana</h2>
         <p>Oil & Gas Processing Student</p>
         <span class="status"><i class="dot"></i> Terbuka untuk belajar dan berkolaborasi</span>
