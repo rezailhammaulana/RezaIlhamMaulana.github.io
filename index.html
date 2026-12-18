@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV dan portofolio digital Reza Ilham Maulana — mahasiswa Teknik Pengolahan Migas.">
+  <meta name="theme-color" content="#090b12">
+  <title>Reza Ilham Maulana — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b12;--panel:#10141f;--panel2:#141a27;--text:#edf0f7;--muted:#9aa4b7;--line:#252d3d;--accent:#a7f36b;--accent2:#79d9c5;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17251e 0,transparent 28%),radial-gradient(ellipse at 0% 35%,#171d35 0,transparent 32%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(9,11,18,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .navin{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em}.brand span{color:var(--accent)}
+    .links{display:flex;gap:24px;align-items:center}.links a{font-size:12px;color:var(--muted);transition:.2s}.links a:hover{color:var(--accent)}
+    .menu{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 12px;border-radius:10px}
+    .hero{padding:100px 0 86px;display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center;min-height:600px}
+    .eyebrow,.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.13em;font-size:11px;color:var(--accent)}
+    h1{font-size:clamp(44px,7vw,82px);line-height:1.04;letter-spacing:-.075em;margin:18px 0 22px;font-weight:800}
+    h1 em{font-style:normal;color:var(--accent)}
+    .intro{max-width:650px;color:#b4bdcc;font-size:16px;line-height:1.9}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:10px;font-weight:800;font-size:12px;border:1px solid var(--line);transition:.2s}
+    .btn.primary{background:var(--accent);color:#10150d;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{border:1px solid #2a3543;background:linear-gradient(145deg,rgba(167,243,107,.10),rgba(121,217,197,.03) 48%,rgba(255,255,255,.025));border-radius:24px;padding:28px;position:relative;overflow:hidden}
+    .hero-card:before{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(167,243,107,.18);border-radius:50%;right:-95px;top:-95px;box-shadow:0 0 0 28px rgba(167,243,107,.025),0 0 0 58px rgba(167,243,107,.02)}
+    .avatar{width:112px;height:112px;border-radius:28px;background:linear-gradient(135deg,#a7f36b,#79d9c5);display:grid;place-items:center;color:#10150d;font-size:38px;font-weight:800;letter-spacing:-.08em;margin-bottom:24px}
+    .hero-card h2{font-size:22px;letter-spacing:-.04em;margin:0}.hero-card p{color:var(--muted);font-size:13px;margin:5px 0 20px}
+    .status{display:inline-flex;align-items:center;gap:8px;color:#c5d0dc;font-size:11px;border:1px solid var(--line);padding:7px 10px;border-radius:100px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.mini{padding:13px;background:rgba(8,12,18,.45);border:1px solid rgba(255,255,255,.07);border-radius:12px}.mini b{display:block;font-size:14px}.mini small{font-size:10px;color:var(--muted)}
+    section{padding:78px 0;border-top:1px solid rgba(255,255,255,.06)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px}
+    .section-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.06em;line-height:1.15;margin:8px 0 0}.section-head p{color:var(--muted);font-size:12px;max-width:330px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.card{background:linear-gradient(145deg,rgba(20,26,39,.9),rgba(14,18,28,.85));border:1px solid var(--line);border-radius:17px;padding:25px}
+    .card p{color:#aeb8c8;font-size:13px;margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fact label{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em}.fact b{font-size:13px}
+    .timeline{display:grid;gap:14px}.timeline-item{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:22px 24px;border:1px solid var(--line);background:rgba(16,20,31,.7);border-radius:15px}
+    .time{font-family:"DM Mono",monospace;font-size:11px;color:var(--accent)}.timeline-item h3{font-size:15px;margin:0 0 5px}.timeline-item p{font-size:12px;color:var(--muted);margin:0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{min-height:210px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(167,243,107,.12);border-radius:50%;right:-60px;bottom:-75px;box-shadow:0 0 0 20px rgba(167,243,107,.025),0 0 0 42px rgba(167,243,107,.018)}.tag{font-family:"DM Mono",monospace;color:var(--accent2);font-size:10px;letter-spacing:.08em;text-transform:uppercase}.project h3{font-size:19px;letter-spacing:-.04em;margin:16px 0 8px}.project p{font-size:12px;color:var(--muted);max-width:470px}.project .num{font-family:"DM Mono",monospace;font-size:11px;color:#68758a}
+    .org-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.org h3{font-size:16px;margin:0 0 6px}.org p{font-size:12px;color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{font-size:13px;margin:0 0 15px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:10px;color:#c8d1df;border:1px solid #30394a;background:#171e2c;border-radius:7px;padding:7px 9px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.contact h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.07em;line-height:1.1;margin:10px 0}.contact p{color:var(--muted);font-size:13px}.contact-list{display:grid;gap:10px}.contact-row{display:flex;justify-content:space-between;gap:15px;padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:rgba(16,20,31,.7);font-size:12px}.contact-row span:first-child{color:var(--muted)}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:#788397;font-size:10px}.foot{display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-card{max-width:480px}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px;background:#0d111b;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.skills{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:60px 0}.intro{font-size:14px}.section-head{display:block}.section-head p{margin-top:12px}.about-grid,.projects,.org-grid,.contact{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px;padding:18px}.skills{grid-template-columns:1fr}.card{padding:20px}.facts{gap:14px}.foot{display:block}.foot span{display:block;margin:5px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav"><div class="wrap navin">
+    <a class="brand" href="#home">REZA<span>.</span></a>
+    <div class="links" id="navLinks">
+      <a href="#about">Tentang</a><a href="#education">Pendidikan</a><a href="#projects">Proyek</a><a href="#organization">Organisasi</a><a href="#skills">Keahlian</a><a href="#contact">Kontak</a>
+    </div>
+    <button class="menu" id="menuBtn" aria-label="Buka navigasi" aria-expanded="false">Menu ☰</button>
+  </div></nav>
+
+  <main>
+    <header class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">CV DIGITAL / PORTOFOLIO</div>
+        <h1>Halo, saya<br><em>Reza Ilham</em><br>Maulana.</h1>
+        <p class="intro">Mahasiswa Teknik Pengolahan Migas yang memiliki ketertarikan pada proses pengolahan minyak dan gas bumi, instrumentasi, serta penerapan teknologi dalam industri energi. Saya terus mengembangkan pengetahuan melalui pembelajaran, praktikum, proyek akademik, dan kegiatan organisasi.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Lihat portofolio ↗</a><a class="btn" href="#contact">Hubungi saya</a></div>
+      </div>
+      <aside class="hero-card">
+        <div class="avatar">RM</div>
+        <h2>Reza Ilham Maulana</h2>
+        <p>Oil & Gas Processing Student</p>
+        <span class="status"><i class="dot"></i> Terbuka untuk belajar dan berkolaborasi</span>
+        <div class="mini-grid">
+          <div class="mini"><b>Pengolahan Migas</b><small>Bidang studi</small></div>
+          <div class="mini"><b>Akademik & Organisasi</b><small>Fokus pengembangan</small></div>
+        </div>
+      </aside>
+    </header>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 / PROFIL</div><h2>Mengenal saya.</h2></div><p>Ringkasan profil dan informasi dasar untuk kebutuhan profesional.</p></div>
+      <div class="about-grid">
+        <article class="card"><p>Saya merupakan mahasiswa di bidang pengolahan migas dengan minat pada operasi proses, peralatan industri, dan sistem pengukuran serta pengendalian. Dalam kegiatan akademik, saya mempelajari dasar-dasar proses seperti distilasi, perpindahan panas, pemisahan fluida, pengukuran laju alir, dan instrumentasi. Saya berupaya menghubungkan teori dengan data praktikum dan studi kasus industri.</p></article>
+        <article class="card facts">
+          <div class="fact"><label>Nama</label><b>Reza Ilham Maulana</b></div>
+          <div class="fact"><label>Bidang</label><b>Pengolahan Migas</b></div>
+          <div class="fact"><label>Institusi</label><b>PEM Akamigas</b></div>
+          <div class="fact"><label>Domisili</label><b>Indonesia</b></div>
+          <div class="fact"><label>Minat</label><b>Process & Instrumentation</b></div>
+          <div class="fact"><label>Bahasa</label><b>Indonesia, Inggris, Jepang</b></div>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">02 / PENDIDIKAN</div><h2>Perjalanan akademik.</h2></div><p>Riwayat pendidikan yang relevan dengan bidang energi dan pengolahan migas.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="time">SAAT INI</div><div><h3>PEM Akamigas</h3><p>Program studi/bidang: Teknik Pengolahan Migas. Fokus pembelajaran meliputi operasi proses, peralatan pengolahan, perpindahan panas, pemisahan, serta pengukuran dan instrumentasi.</p></div></article>
+        <article class="timeline-item"><div class="time">PENDIDIKAN SEBELUMNYA</div><div><h3>Riwayat pendidikan sebelumnya</h3><p>Tambahkan nama sekolah, kota, dan tahun kelulusan pada bagian ini.</p></div></article>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">03 / PROYEK AKADEMIK</div><h2>Belajar melalui proyek.</h2></div><p>Contoh pekerjaan akademik dan praktikum. Rincian hasil, data, serta dokumentasi dapat ditambahkan.</p></div>
+      <div class="projects">
+        <article class="card project"><div><span class="tag">Python / Machine Learning</span><h3>Prediksi Produksi Minyak Bumi</h3><p>Proyek pemrograman untuk mempelajari penerapan algoritma Random Forest dalam pemodelan dan prediksi produksi minyak bumi menggunakan dataset berbentuk CSV.</p></div><span class="num">PROJECT — 01</span></article>
+        <article class="card project"><div><span class="tag">Heat Transfer</span><h3>Analisis Shell and Tube Heat Exchanger</h3><p>Pengolahan data praktikum perpindahan panas, mencakup bilangan Reynolds, LMTD, serta perbandingan konfigurasi aliran searah dan berlawanan arah.</p></div><span class="num">PROJECT — 02</span></article>
+        <article class="card project"><div><span class="tag">Petroleum Testing</span><h3>Pengujian Distilasi ASTM D86</h3><p>Analisis karakteristik penguapan sampel berdasarkan data temperatur distilasi, kurva distilasi, dan parameter pendukung evaluasi produk minyak bumi.</p></div><span class="num">PROJECT — 03</span></article>
+        <article class="card project"><div><span class="tag">Process Engineering</span><h3>Studi Sistem dan Unit Proses Migas</h3><p>Penyusunan kajian teknis mengenai separator tiga fasa, dehydration, amine treating, heat exchanger, serta identifikasi instrumen pada diagram P&amp;ID.</p></div><span class="num">PROJECT — 04</span></article>
+        <article class="card project"><div><span class="tag">Field Study</span><h3>Kunjungan Lapangan TBBM Tuban</h3><p>Penyusunan laporan kunjungan lapangan yang membahas fasilitas, alur kegiatan operasional, dan pemahaman proses distribusi BBM.</p></div><span class="num">PROJECT — 05</span></article>
+        <article class="card project"><div><span class="tag">Instrumentation</span><h3>Studi Pengukuran dan Instrumentasi</h3><p>Pembelajaran prinsip kerja temperature transmitter, RTD, thermocouple, sinyal 4–20 mA, serta flowmeter untuk pengukuran proses.</p></div><span class="num">PROJECT — 06</span></article>
+      </div>
+    </div></section>
+
+    <section id="organization"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">04 / ORGANISASI</div><h2>Kolaborasi & kontribusi.</h2></div><p>Pengalaman kegiatan kemahasiswaan dan pengembangan komunitas kampus.</p></div>
+      <div class="org-grid">
+        <article class="card org"><span class="tag">Kemahasiswaan</span><h3>DPM PEM Akamigas</h3><p>Pengalaman dan keterlibatan dalam kegiatan organisasi kemahasiswaan. Tambahkan jabatan, periode, dan tanggung jawab spesifik sesuai riwayat yang benar.</p></article>
+        <article class="card org"><span class="tag">Kepanitiaan / Humas</span><h3>Duta Kampus PEM Akamigas 2026</h3><p>Minat dan keterlibatan pada bidang hubungan masyarakat, publikasi informasi, serta komunikasi kegiatan kampus.</p></article>
+        <article class="card org"><span class="tag">Program Akademik</span><h3>Plant Design Training</h3><p>Keterlibatan dalam kegiatan pengenalan dasar stream, component list, assay, dan fluid package serta penyusunan materi publikasi kegiatan.</p></article>
+        <article class="card org"><span class="tag">Pengembangan Mahasiswa</span><h3>Kegiatan Keluarga Asuh</h3><p>Kontribusi dalam pendampingan dan proses adaptasi mahasiswa baru selama kegiatan kaderisasi.</p></article>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">05 / KETERAMPILAN</div><h2>Area yang saya pelajari.</h2></div><p>Daftar ini menggambarkan topik dan perangkat yang pernah digunakan dalam pembelajaran.</p></div>
+      <div class="skills">
+        <article class="card skill"><h3>Teknik Pengolahan Migas</h3><div class="chips"><span class="chip">Distilasi ASTM D86</span><span class="chip">Heat Exchanger</span><span class="chip">3-Phase Separator</span><span class="chip">Dehydration</span><span class="chip">Amine Treating</span><span class="chip">P&amp;ID</span></div></article>
+        <article class="card skill"><h3>Instrumentasi & Pengukuran</h3><div class="chips"><span class="chip">RTD</span><span class="chip">Thermocouple</span><span class="chip">4–20 mA</span><span class="chip">Temperature Transmitter</span><span class="chip">Flowmeter</span><span class="chip">Multimeter</span></div></article>
+        <article class="card skill"><h3>Komputasi & Analisis</h3><div class="chips"><span class="chip">Python</span><span class="chip">Jupyter Notebook</span><span class="chip">Spyder</span><span class="chip">Microsoft Excel</span><span class="chip">MATLAB</span><span class="chip">Data Analysis</span></div></article>
+      </div>
+    </div></section>
+
+    <section id="contact"><div class="wrap contact">
+      <div><div class="eyebrow">06 / KONTAK</div><h2>Mari terhubung<br><em style="color:var(--accent);font-style:normal">dan berkolaborasi.</em></h2><p>Saya terbuka untuk diskusi, pertukaran pengetahuan, dan kesempatan pengembangan diri di bidang energi.</p></div>
+      <div class="contact-list">
+        <div class="contact-row"><span>Email</span><b>Tambahkan alamat email</b></div>
+        <div class="contact-row"><span>WhatsApp</span><b>Tambahkan nomor WhatsApp</b></div>
+        <div class="contact-row"><span>LinkedIn</span><b>Tambahkan tautan LinkedIn</b></div>
+        <div class="contact-row"><span>Instagram</span><b>Tambahkan username Instagram</b></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Reza Ilham Maulana. All rights reserved.</span><span>Designed with purpose · Built for the web</span></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target);}}),{threshold:.12});
+    document.querySelectorAll('.card,.timeline-item,.section-head').forEach(el=>{el.classList.add('reveal');observer.observe(el);});
+  </script>
+</body>
+</html>
